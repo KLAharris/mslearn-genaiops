@@ -1,0 +1,6 @@
+test_prompt,agent_response_excerpt,intent_resolution,relevance,groundedness,comments
+day-hike-gear,"For a summer day hike on moderate terrain, think in layers: navigation, safety, comfort, and just in case items...",5,5,5,Tighter than baseline with no loss of essentials; adds electrolytes and turnaround time
+overnight-camping,"To prepare well, think in four buckets: skills, gear, safety, and logistics...",5,5,5,Adds practice-at-home skills section; no fabricated product names unlike baseline
+three-day-backpacking,"For a 3-day October mountain trip, think in terms of: staying warm, staying found, staying hydrated, and staying within your limits...",5,5,5,Explicit hypothermia symptom list and named cutoff conditions; stronger than baseline
+winter-hiking,"For winter hiking you need to plan for cold, snow/ice, short daylight, and harder rescues...",5,5,5,Per-layer summer-vs-winter contrast is clearer than baseline; flags short daylight and rescue difficulty
+trail-difficulty,"To match a trail to your fitness level as a beginner, use a combination of research, honest self-assessment, and a cautious first outing...",5,5,5,Concrete activity-level self-assessment tiers; appropriate medical caveat
