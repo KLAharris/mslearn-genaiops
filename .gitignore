@@ -420,3 +420,10 @@ FodyWeavers.xsd
 *.msm
 *.msp
 .azure
+
+# Local virtual environment (macOS/lab setup)
+.venv/
+
+# Local env backups
+*.env.bak
+.env.oldlab.bak
