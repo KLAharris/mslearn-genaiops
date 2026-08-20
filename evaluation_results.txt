@@ -2,14 +2,18 @@
  Trail Guide Agent - Evaluation Results
 ================================================================================
 
-  Eval ID      : eval_7c4c645fbe2c4e9e83d2c1b3af300106
-  Run ID       : evalrun_97c6ed6859324fc0bb01dce5df3ecb75
+  Eval ID      : eval_f3725d294ff149b18b152f0bdd4486d8
+  Run ID       : evalrun_f70e9c73760847639ac95dae43112058
   Total items  : 89
   Errored items: 0
   Scored items : 89
 
 Average Scores (1-5 scale, threshold: 3)
-  No scores returned — open Azure AI Foundry portal > Evaluations for details.
+  Intent Resolution: 4.97 (n=89)
+  Relevance        : 5.00 (n=89)
+  Groundedness     : 4.96 (n=89)
 
 Pass Rates (score >= 3)
-  No scores returned.
+  Intent Resolution: 100.0%
+  Relevance        : 100.0%
+  Groundedness     : 98.9%
