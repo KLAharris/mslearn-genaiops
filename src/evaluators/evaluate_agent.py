@@ -332,10 +332,18 @@ def retrieve_and_display_results(eval_object, run):
     }
 
     for item in scored_items:
-        if hasattr(item, "evaluator_outputs"):
-            for output in item.evaluator_outputs:
-                if output.name in scores and hasattr(output, "score"):
-                    scores[output.name].append(output.score)
+        # The SDK returns per-evaluator scores on `results`, where each entry
+        # carries name/metric, score, label, reason and threshold.
+        for output in getattr(item, "results", None) or []:
+            if isinstance(output, dict):
+                name  = output.get("name") or output.get("metric")
+                score = output.get("score")
+            else:
+                name  = getattr(output, "name", None) or getattr(output, "metric", None)
+                score = getattr(output, "score", None)
+
+            if name in scores and score is not None:
+                scores[name].append(float(score))
 
     # --- Build summary text (printed to console and written to file) ---
     # Everything written to `lines` ends up both on screen and in the file,
